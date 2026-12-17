@@ -1,0 +1,47 @@
+[
+ {
+  "id": "p01",
+  "w": 2163,
+  "h": 2700,
+  "lum": 0.133,
+  "focusY": 0.42,
+  "src": "27781680.jpg",
+  "page": "https://www.pexels.com/photo/27781680/"
+ },
+ {
+  "id": "p02",
+  "w": 2560,
+  "h": 1707,
+  "lum": 0.144,
+  "focusY": 0.8,
+  "src": "37715157.jpg",
+  "page": "https://www.pexels.com/photo/37715157/"
+ },
+ {
+  "id": "p03",
+  "w": 2560,
+  "h": 3893,
+  "lum": 0.213,
+  "focusY": 0.6,
+  "src": "33635368.jpg",
+  "page": "https://www.pexels.com/photo/33635368/"
+ },
+ {
+  "id": "p04",
+  "w": 2560,
+  "h": 3413,
+  "lum": 0.157,
+  "focusY": 0.58,
+  "src": "40134485.jpg",
+  "page": "https://www.pexels.com/photo/40134485/"
+ },
+ {
+  "id": "p05",
+  "w": 2560,
+  "h": 3840,
+  "lum": 0.276,
+  "focusY": 0.28,
+  "src": "29393580.jpg",
+  "page": "https://www.pexels.com/photo/29393580/"
+ }
+]
